@@ -1,0 +1,15 @@
+# MIME types for 3D web assets
+<IfModule mod_mime.c>
+  AddType application/wasm .wasm
+  AddType image/ktx2 .ktx2
+  AddType model/gltf-binary .glb
+  AddType model/gltf+json .gltf
+  AddType application/octet-stream .drc
+  AddType image/x-exr .exr
+  AddType audio/ogg .ogg
+</IfModule>
+
+# Enable CORS for assets
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "*"
+</IfModule>

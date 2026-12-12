@@ -1,0 +1,12 @@
+{
+  "name": "interactive-3d-webgl-experience",
+  "version": "1.0.0",
+  "private": false,
+  "description": "An immersive real-time 3D environment built with Three.js and WebGL.",
+  "type": "module",
+  "scripts": {
+    "start": "python serve.py 8080",
+    "serve": "npx serve -l 8080"
+  },
+  "license": "UNLICENSED"
+}
